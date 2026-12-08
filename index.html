@@ -1,0 +1,1863 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPI Bahasa Inggris Kelas 7 — There is vs There are</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: '#0F172A',
+            tealBrand: '#0D9488',
+            blueBrand: '#0284C7',
+            orangeBrand: '#EA580C',
+            amberBrand: '#F59E0B',
+            goldBrand: '#FACC15',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Gaya dasar & animasi taktil ramah layar sentuh (PID) */
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    input, textarea {
+      user-select: text;
+    }
+    .btn-tactile {
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+    }
+    .btn-tactile:active {
+      transform: scale(0.96);
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.35s ease-out forwards;
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.9); }
+      70% { transform: scale(1.03); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .animate-pop {
+      animation: popIn 0.3s ease-out forwards;
+    }
+    /* Custom scrollbar halus */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+
+  <!-- ==================== TOAST NOTIFICATION (PENGGANTI ALERT) ==================== -->
+  <div id="toastContainer" class="fixed top-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== 1. HALAMAN LOGIN (GERBANG MASUK) ==================== -->
+  <section id="loginPage" class="flex-1 flex flex-col justify-between min-h-screen bg-gradient-to-br from-slate-50 via-teal-50/40 to-orange-50/40 p-4 sm:p-6">
+    <div class="flex-1 flex items-center justify-center py-6">
+      <div class="w-full max-w-4xl bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden grid grid-cols-1 md:grid-cols-12 animate-fade-up">
+        
+        <!-- Panel Kiri: Ilustrasi Edukatif -->
+        <div class="md:col-span-5 bg-navy text-white p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+          <!-- Dekorasi Latar -->
+          <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-teal-500/20 blur-2xl"></div>
+          <div class="absolute -bottom-12 -left-12 w-40 h-40 rounded-full bg-orange-500/20 blur-2xl"></div>
+
+          <div class="relative z-10">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-goldBrand text-xs font-bold tracking-wider uppercase mb-4">
+              <span>🇬🇧</span> Bahasa Inggris • Kelas VII
+            </span>
+            <h1 class="text-3xl sm:text-4xl font-black leading-tight tracking-tight">
+              <span class="text-teal-400">THERE IS</span>
+              <span class="text-slate-300 text-2xl mx-1">vs</span>
+              <span class="text-orange-400">THERE ARE</span>
+            </h1>
+            <p class="mt-3 text-slate-300 text-sm leading-relaxed">
+              Media Pembelajaran Interaktif (MPI) Semester 2 untuk memahami keberadaan benda tunggal, jamak, dan tak terhitung secara menyenangkan.
+            </p>
+          </div>
+
+          <!-- Ilustrasi SVG Edukatif -->
+          <div class="relative z-10 my-6 bg-white/5 border border-white/10 rounded-2xl p-4 flex items-center justify-around">
+            <div class="text-center">
+              <div class="w-16 h-16 mx-auto rounded-2xl bg-teal-500/20 border border-teal-400/40 flex items-center justify-center text-3xl shadow-inner">
+                🍎
+              </div>
+              <p class="mt-2 text-xs font-bold text-teal-300">1 Benda</p>
+              <p class="text-[11px] text-slate-300">There is an apple</p>
+            </div>
+            <div class="h-12 w-px bg-white/15"></div>
+            <div class="text-center">
+              <div class="w-16 h-16 mx-auto rounded-2xl bg-orange-500/20 border border-orange-400/40 flex items-center justify-center text-2xl shadow-inner">
+                📚
+              </div>
+              <p class="mt-2 text-xs font-bold text-orange-300">2+ Benda</p>
+              <p class="text-[11px] text-slate-300">There are books</p>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex items-center gap-3 text-xs text-slate-300 pt-2 border-t border-white/10">
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-teal-400 to-blue-500 flex items-center justify-center font-extrabold text-navy text-sm shrink-0">
+              NN
+            </div>
+            <div>
+              <p class="font-bold text-white">Guru Nova Nasako</p>
+              <p class="text-slate-400">SMPN 1 Kelumpang Barat</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel Kanan: Form Login Siswa -->
+        <div class="md:col-span-7 p-7 sm:p-10 flex flex-col justify-center">
+          <div class="mb-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-navy">Selamat Datang, Siswa! 👋</h2>
+            <p class="text-slate-500 text-sm mt-1">
+              Masukkan nama lengkap dan nomor absenmu untuk mulai belajar dan bermain.
+            </p>
+          </div>
+
+          <form id="loginForm" class="space-y-5" novalidate>
+            <div>
+              <label for="studentNameInput" class="block text-sm font-bold text-slate-700 mb-2">
+                Nama Lengkap Siswa <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="studentNameInput"
+                placeholder="Contoh: Ahmad Pratama"
+                autocomplete="off"
+                class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-tealBrand focus:ring-4 focus:ring-teal-500/15 outline-none text-base font-medium transition"
+              />
+            </div>
+
+            <div>
+              <label for="studentAbsenInput" class="block text-sm font-bold text-slate-700 mb-2">
+                Nomor Absen <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="number"
+                id="studentAbsenInput"
+                min="1"
+                max="99"
+                placeholder="Contoh: 12"
+                class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-orangeBrand focus:ring-4 focus:ring-orange-500/15 outline-none text-base font-medium transition"
+              />
+            </div>
+
+            <div id="loginError" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-semibold flex items-center gap-2">
+              <span>⚠️</span>
+              <span id="loginErrorText">Mohon isi Nama Lengkap dan Nomor Absen terlebih dahulu.</span>
+            </div>
+
+            <button
+              type="submit"
+              class="btn-tactile w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-tealBrand to-blueBrand hover:from-teal-700 hover:to-sky-700 text-white font-extrabold text-lg shadow-lg shadow-teal-600/25 flex items-center justify-center gap-2"
+            >
+              <span>Masuk & Mulai Belajar</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="mt-6 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 font-semibold">✨ Ramah Layar Sentuh (PID)</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 font-semibold">🔊 Audio Pelafalan EN-US</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 font-semibold">🎮 Game 1 & 2 Player</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Login -->
+    <footer class="text-center py-4 text-xs sm:text-sm font-semibold text-slate-500">
+      Karya dari <span class="text-navy font-bold">Nova Nasako, SMPN 1 Kelumpang Barat</span>
+    </footer>
+  </section>
+
+  <!-- ==================== 2. APLIKASI UTAMA (SETELAH LOGIN) ==================== -->
+  <div id="mainApp" class="hidden min-h-screen flex flex-col">
+    
+    <!-- Header / Navbar Tetap -->
+    <header class="sticky top-0 z-40 bg-navy text-white shadow-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-tealBrand to-orangeBrand flex items-center justify-center font-black text-white text-lg shadow">
+            EN
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-extrabold leading-tight tracking-tight">
+              <span class="text-teal-400">THERE IS</span> <span class="text-slate-400 text-xs">vs</span> <span class="text-orange-400">THERE ARE</span>
+            </h1>
+            <p class="text-[11px] text-slate-400 font-medium">Bahasa Inggris Kelas 7 • Semester 2</p>
+          </div>
+        </div>
+
+        <!-- Info Siswa & Kontrol Audio/Logout -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <div class="flex items-center gap-2 bg-white/10 border border-white/15 px-3 py-1.5 rounded-xl">
+            <span class="text-base">🎓</span>
+            <div class="leading-tight">
+              <p id="headerStudentName" class="text-xs sm:text-sm font-bold text-white truncate max-w-[130px] sm:max-w-[200px]">Siswa</p>
+              <p id="headerStudentAbsen" class="text-[11px] text-goldBrand font-semibold">No. Absen: -</p>
+            </div>
+          </div>
+
+          <!-- Tombol Mute / Unmute -->
+          <button
+            id="muteBtn"
+            onclick="toggleMute()"
+            title="Matikan/Nyalakan Suara"
+            class="btn-tactile p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center"
+          >
+            <span id="muteIcon" class="text-lg">🔊</span>
+          </button>
+
+          <!-- Tombol Logout -->
+          <button
+            onclick="logoutStudent()"
+            class="btn-tactile px-3.5 py-2.5 rounded-xl bg-red-500/90 hover:bg-red-600 text-white text-xs sm:text-sm font-bold flex items-center gap-1.5"
+          >
+            <span>Keluar</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigasi 5 Menu Utama (Ramah Sentuh) -->
+      <nav class="bg-slate-800/90 border-t border-slate-700/80 overflow-x-auto">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2 flex items-center justify-start sm:justify-center gap-2 min-w-max">
+          <button onclick="switchTab('identitas')" data-tab="identitas" class="nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 transition">
+            <span>🪪</span> Identitas
+          </button>
+          <button onclick="switchTab('materi')" data-tab="materi" class="nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 transition">
+            <span>📘</span> Materi
+          </button>
+          <button onclick="switchTab('game')" data-tab="game" class="nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 transition">
+            <span>🎮</span> Game Edukasi
+          </button>
+          <button onclick="switchTab('latihan')" data-tab="latihan" class="nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 transition">
+            <span>📝</span> Soal Latihan
+          </button>
+          <button onclick="switchTab('refleksi')" data-tab="refleksi" class="nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 transition">
+            <span>💭</span> Refleksi
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+      <!-- ==================== TAB 1: IDENTITAS ==================== -->
+      <section id="tab-identitas" class="tab-content animate-fade-up space-y-6">
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-gradient-to-r from-navy via-slate-800 to-teal-900 p-6 sm:p-8 text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-goldBrand text-navy text-xs font-extrabold uppercase tracking-wider mb-2">
+                Identitas Media Pembelajaran
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-black">Media Pembelajaran Interaktif (MPI)</h2>
+              <p class="text-slate-300 text-sm sm:text-base mt-1">Bahasa Inggris Kelas VII — Semester 2</p>
+            </div>
+            <div class="flex items-center gap-3 bg-white/10 backdrop-blur px-4 py-3 rounded-2xl border border-white/15">
+              <div class="w-12 h-12 rounded-xl bg-goldBrand text-navy font-black text-xl flex items-center justify-center">
+                NN
+              </div>
+              <div>
+                <p class="font-extrabold text-white text-base">Nova Nasako</p>
+                <p class="text-xs text-teal-300 font-semibold">Guru Nova Nasako • SMPN 1 Kelumpang Barat</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Pengembang / Guru Pengampu</p>
+              <p class="text-lg font-extrabold text-navy mt-1">Nova Nasako (Guru Nova Nasako)</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Instansi / Sekolah</p>
+              <p class="text-lg font-extrabold text-navy mt-1">SMPN 1 Kelumpang Barat</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Mata Pelajaran</p>
+              <p class="text-lg font-extrabold text-tealBrand mt-1">Bahasa Inggris</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Kelas / Semester</p>
+              <p class="text-lg font-extrabold text-navy mt-1">Kelas VII (7) / Semester 2</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-orange-50/70 border border-orange-200 md:col-span-2">
+              <p class="text-xs font-bold text-orangeBrand uppercase tracking-wider">Materi Pokok</p>
+              <p class="text-lg font-extrabold text-navy mt-1">There is dan There are (Menyatakan Keberadaan Benda)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Capaian & Tujuan Pembelajaran -->
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-xl bg-teal-100 text-tealBrand flex items-center justify-center text-xl">🎯</div>
+            <div>
+              <h3 class="text-xl font-extrabold text-navy">Capaian & Tujuan Pembelajaran</h3>
+              <p class="text-sm text-slate-500">Setelah mempelajari materi ini, peserta didik diharapkan mampu:</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-teal-50/60 border border-teal-200/70">
+              <span class="w-8 h-8 rounded-lg bg-tealBrand text-white font-extrabold flex items-center justify-center shrink-0">1</span>
+              <p class="text-sm sm:text-base text-slate-700 font-medium">
+                <strong>Mengidentifikasi</strong> fungsi sosial dan struktur ungkapan <span class="text-tealBrand font-bold">There is</span> dan <span class="text-orangeBrand font-bold">There are</span> untuk menyatakan keberadaan benda atau orang di suatu tempat.
+              </p>
+            </div>
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-orange-50/60 border border-orange-200/70">
+              <span class="w-8 h-8 rounded-lg bg-orangeBrand text-white font-extrabold flex items-center justify-center shrink-0">2</span>
+              <p class="text-sm sm:text-base text-slate-700 font-medium">
+                <strong>Membedakan</strong> penggunaan <em>There is</em> untuk benda tunggal (<em>singular</em>) & tak terhitung (<em>uncountable</em>) serta <em>There are</em> untuk benda jamak (<em>plural</em>).
+              </p>
+            </div>
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-sky-50/60 border border-sky-200/70">
+              <span class="w-8 h-8 rounded-lg bg-blueBrand text-white font-extrabold flex items-center justify-center shrink-0">3</span>
+              <p class="text-sm sm:text-base text-slate-700 font-medium">
+                <strong>Menggunakan</strong> pola kalimat positif (+), negatif (-), dan tanya (?) lengkap dengan <em>a/an, some,</em> dan <em>any</em> secara tepat.
+              </p>
+            </div>
+            <div class="flex items-start gap-3 p-4 rounded-2xl bg-amber-50/60 border border-amber-200/70">
+              <span class="w-8 h-8 rounded-lg bg-amberBrand text-white font-extrabold flex items-center justify-center shrink-0">4</span>
+              <p class="text-sm sm:text-base text-slate-700 font-medium">
+                <strong>Membuat kalimat</strong> sederhana tentang benda-benda di sekitar kelas/rumah secara lisan maupun tertulis dengan percaya diri.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex justify-end">
+            <button onclick="switchTab('materi')" class="btn-tactile px-6 py-3.5 rounded-2xl bg-navy hover:bg-slate-800 text-white font-bold flex items-center gap-2 shadow">
+              <span>Lanjut ke Materi</span>
+              <span>➔</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: MATERI (SESUAI INFOGRAFIK) ==================== -->
+      <section id="tab-materi" class="tab-content hidden animate-fade-up space-y-6">
+        
+        <!-- Header Infografik -->
+        <div class="bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-md relative overflow-hidden">
+          <div class="absolute right-0 top-0 w-64 h-64 bg-teal-500/15 rounded-full blur-3xl"></div>
+          <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-goldBrand text-navy text-xs font-black tracking-wider uppercase mb-2">
+                GRAMMAR FOCUS
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-black tracking-tight">
+                <span class="text-teal-400">THERE IS</span> <span class="text-slate-300 text-2xl">vs</span> <span class="text-orange-400">THERE ARE</span>
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base mt-1">
+                Panduan Penggunaan untuk Menyatakan Keberadaan ("Ada" / "Terdapat")
+              </p>
+            </div>
+
+            <!-- Filter Tampilan Materi -->
+            <div class="flex flex-wrap gap-2 bg-white/10 p-1.5 rounded-2xl border border-white/15">
+              <button onclick="setMateriView('both')" id="btnViewBoth" class="btn-tactile px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-navy">
+                Bandingkan (2 Kolom)
+              </button>
+              <button onclick="setMateriView('is')" id="btnViewIs" class="btn-tactile px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white hover:bg-white/10">
+                Fokus: There is
+              </button>
+              <button onclick="setMateriView('are')" id="btnViewAre" class="btn-tactile px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white hover:bg-white/10">
+                Fokus: There are
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Perbandingan 2 Kolom Interaktif -->
+        <div id="materiGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          
+          <!-- KOLOM KIRI: THERE IS -->
+          <div id="cardThereIs" class="bg-white rounded-3xl shadow-sm border-2 border-teal-200 overflow-hidden flex flex-col">
+            <div class="bg-gradient-to-r from-tealBrand to-blueBrand p-5 text-white flex items-center justify-between">
+              <div>
+                <h3 class="text-2xl font-black tracking-tight">THERE IS</h3>
+                <p class="text-teal-100 text-sm font-semibold">Tunggal (Singular / 1) & Tak Terhitung (Uncountable)</p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center font-black text-2xl">
+                1
+              </div>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-5 flex-1">
+              <div class="p-4 rounded-2xl bg-teal-50 border border-teal-200/80 text-sm text-slate-700 leading-relaxed">
+                <strong class="text-tealBrand">Pengertian:</strong> Digunakan untuk menyatakan keberadaan <strong>1 benda</strong> yang dapat dihitung (<em>singular</em>) atau benda yang <strong>tidak dapat dihitung</strong> (<em>uncountable</em> seperti air, susu, gula).
+                <div class="mt-2 inline-block px-2.5 py-1 rounded-lg bg-white border border-teal-200 text-xs font-bold text-teal-800">
+                  Singkatan: There is = There's
+                </div>
+              </div>
+
+              <!-- Rumus There Is -->
+              <div class="space-y-2">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Pola Kalimat (Rumus)</p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-700 font-black text-xs">(+)</span>
+                  <span class="font-semibold text-slate-800">There is + a/an + Singular Noun / Uncountable Noun</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-700 font-black text-xs">(-)</span>
+                  <span class="font-semibold text-slate-800">There is not (isn't) + ...</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-sky-100 text-sky-700 font-black text-xs">(?)</span>
+                  <span class="font-semibold text-slate-800">Is there + ...? <span class="text-xs text-slate-500 font-normal">(Yes, there is. / No, there isn't.)</span></span>
+                </div>
+              </div>
+
+              <!-- Contoh Kalimat Interaktif dengan Speaker -->
+              <div class="space-y-3">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Contoh Kalimat (Klik 🔊 untuk Mendengar)</p>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-tealBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-teal-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">🍎</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-emerald-600">(+)</span> There is a red apple on the table.</p>
+                      <p class="text-xs text-slate-500">Ada sebuah apel merah di atas meja.</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('There is a red apple on the table.')" class="btn-tactile p-2.5 rounded-xl bg-teal-100 hover:bg-tealBrand hover:text-white text-tealBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-tealBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-teal-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">🥛</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-emerald-600">(+)</span> There is some milk in the glass.</p>
+                      <p class="text-xs text-slate-500">Ada sedikit susu di dalam gelas. <em>(Uncountable)</em></p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('There is some milk in the glass.')" class="btn-tactile p-2.5 rounded-xl bg-teal-100 hover:bg-tealBrand hover:text-white text-tealBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-tealBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-rose-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">🐱</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-rose-600">(-)</span> There isn't a cat in the room.</p>
+                      <p class="text-xs text-slate-500">Tidak ada seekor kucing di dalam ruangan.</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('There is not a cat in the room.')" class="btn-tactile p-2.5 rounded-xl bg-teal-100 hover:bg-tealBrand hover:text-white text-tealBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-tealBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-sky-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">🧂</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-sky-600">(?)</span> Is there any sugar left?</p>
+                      <p class="text-xs text-slate-500">Apakah ada gula yang tersisa?</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('Is there any sugar left?')" class="btn-tactile p-2.5 rounded-xl bg-teal-100 hover:bg-tealBrand hover:text-white text-tealBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KOLOM KANAN: THERE ARE -->
+          <div id="cardThereAre" class="bg-white rounded-3xl shadow-sm border-2 border-orange-200 overflow-hidden flex flex-col">
+            <div class="bg-gradient-to-r from-orangeBrand to-amberBrand p-5 text-white flex items-center justify-between">
+              <div>
+                <h3 class="text-2xl font-black tracking-tight">THERE ARE</h3>
+                <p class="text-orange-100 text-sm font-semibold">Jamak (Plural / 2 benda atau lebih)</p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center font-black text-2xl">
+                2+
+              </div>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-5 flex-1">
+              <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200/80 text-sm text-slate-700 leading-relaxed">
+                <strong class="text-orangeBrand">Pengertian:</strong> Digunakan untuk menyatakan keberadaan <strong>lebih dari 1 benda</strong> (jamak / <em>plural</em>) yang dapat dihitung. Kata bendanya biasanya berakhiran <strong>-s / -es</strong>.
+                <div class="mt-2 inline-block px-2.5 py-1 rounded-lg bg-white border border-orange-200 text-xs font-bold text-orange-800">
+                  Catatan: There are tidak disingkat pada tulisan formal!
+                </div>
+              </div>
+
+              <!-- Rumus There Are -->
+              <div class="space-y-2">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Pola Kalimat (Rumus)</p>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-700 font-black text-xs">(+)</span>
+                  <span class="font-semibold text-slate-800">There are + angka/some/many + Plural Noun (-s/-es)</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-700 font-black text-xs">(-)</span>
+                  <span class="font-semibold text-slate-800">There are not (aren't) + any + Plural Noun</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-sky-100 text-sky-700 font-black text-xs">(?)</span>
+                  <span class="font-semibold text-slate-800">Are there + any + ...? <span class="text-xs text-slate-500 font-normal">(Yes, there are. / No, there aren't.)</span></span>
+                </div>
+              </div>
+
+              <!-- Contoh Kalimat Interaktif dengan Speaker -->
+              <div class="space-y-3">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Contoh Kalimat (Klik 🔊 untuk Mendengar)</p>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-orangeBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-orange-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">📚</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-emerald-600">(+)</span> There are three colorful books on the shelf.</p>
+                      <p class="text-xs text-slate-500">Ada tiga buku warna-warni di atas rak.</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('There are three colorful books on the shelf.')" class="btn-tactile p-2.5 rounded-xl bg-orange-100 hover:bg-orangeBrand hover:text-white text-orangeBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-orangeBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-orange-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">✏️</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-emerald-600">(+)</span> There are many pencils in the box.</p>
+                      <p class="text-xs text-slate-500">Ada banyak pensil di dalam kotak.</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('There are many pencils in the box.')" class="btn-tactile p-2.5 rounded-xl bg-orange-100 hover:bg-orangeBrand hover:text-white text-orangeBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-orangeBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-rose-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">🪑</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-rose-600">(-)</span> There aren't any chairs here.</p>
+                      <p class="text-xs text-slate-500">Tidak ada kursi sama sekali di sini.</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('There are not any chairs here.')" class="btn-tactile p-2.5 rounded-xl bg-orange-100 hover:bg-orangeBrand hover:text-white text-orangeBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-orangeBrand transition flex items-center justify-between gap-3 shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <span class="text-3xl bg-sky-50 w-12 h-12 rounded-xl flex items-center justify-center shrink-0">🍎🍎</span>
+                    <div>
+                      <p class="font-bold text-navy text-sm sm:text-base"><span class="text-sky-600">(?)</span> Are there two apples on the plate?</p>
+                      <p class="text-xs text-slate-500">Apakah ada dua apel di atas piring?</p>
+                    </div>
+                  </div>
+                  <button onclick="speakText('Are there two apples on the plate?')" class="btn-tactile p-2.5 rounded-xl bg-orange-100 hover:bg-orangeBrand hover:text-white text-orangeBrand transition shrink-0" title="Dengarkan">🔊</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUICK TIPS / ATURAN PENTING -->
+        <div class="bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-goldBrand rounded-3xl p-6 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-10 h-10 rounded-xl bg-goldBrand text-navy flex items-center justify-center text-xl shadow-sm">💡</span>
+            <div>
+              <h3 class="text-lg sm:text-xl font-black text-navy">QUICK TIPS / ATURAN PENTING!</h3>
+              <p class="text-xs sm:text-sm text-slate-600 font-medium">Perhatikan kata bendanya agar tidak tertukar:</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-white/90 p-4 rounded-2xl border border-amber-200">
+              <p class="font-extrabold text-navy text-sm mb-1">1. Gunakan <span class="text-tealBrand">a / an</span> untuk Tunggal</p>
+              <p class="text-xs sm:text-sm text-slate-600"><em>a book</em> (bunyi konsonan), <em>an apple / an umbrella</em> (bunyi vokal).</p>
+            </div>
+            <div class="bg-white/90 p-4 rounded-2xl border border-amber-200">
+              <p class="font-extrabold text-navy text-sm mb-1">2. Bedakan <span class="text-emerald-600">some</span> vs <span class="text-rose-600">any</span></p>
+              <p class="text-xs sm:text-sm text-slate-600">Gunakan <strong>some</strong> pada kalimat positif (+), dan <strong>any</strong> pada kalimat negatif (-) & tanya (?).</p>
+            </div>
+            <div class="bg-white/90 p-4 rounded-2xl border border-amber-200">
+              <p class="font-extrabold text-navy text-sm mb-1">3. Uncountable = <span class="text-tealBrand">There is</span></p>
+              <p class="text-xs sm:text-sm text-slate-600">Benda tak terhitung (<em>water, milk, sugar, money, sand</em>) <strong>SELALU</strong> memakai <strong>There is</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MINI LAB KALIMAT INTERAKTIF -->
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl bg-navy text-goldBrand flex items-center justify-center text-xl">🧪</span>
+            <div>
+              <h3 class="text-xl font-extrabold text-navy">Mini Lab Kalimat Interaktif</h3>
+              <p class="text-sm text-slate-500">Pilih benda, jumlah, dan jenis kalimat untuk melihat rumus bekerja secara otomatis!</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-500 mb-2">1. Pilih Benda</label>
+              <select id="labNoun" onchange="updateMiniLab()" class="w-full p-3.5 rounded-xl border-2 border-slate-200 font-bold text-navy focus:border-tealBrand outline-none">
+                <option value="apple">🍎 Apple (Apel - Countable)</option>
+                <option value="book">📘 Book (Buku - Countable)</option>
+                <option value="pencil">✏️ Pencil (Pensil - Countable)</option>
+                <option value="chair">🪑 Chair (Kursi - Countable)</option>
+                <option value="water">💧 Water (Air - Uncountable)</option>
+                <option value="milk">🥛 Milk (Susu - Uncountable)</option>
+                <option value="sugar">🧂 Sugar (Gula - Uncountable)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-500 mb-2">2. Pilih Jumlah</label>
+              <select id="labQty" onchange="updateMiniLab()" class="w-full p-3.5 rounded-xl border-2 border-slate-200 font-bold text-navy focus:border-orangeBrand outline-none">
+                <option value="1">1 (Tunggal / Singular)</option>
+                <option value="2">2 (Dua / Plural)</option>
+                <option value="3">3 (Tiga / Plural)</option>
+                <option value="many">Banyak (Many / Some)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-500 mb-2">3. Jenis Kalimat</label>
+              <select id="labType" onchange="updateMiniLab()" class="w-full p-3.5 rounded-xl border-2 border-slate-200 font-bold text-navy focus:border-blueBrand outline-none">
+                <option value="pos">(+) Positif</option>
+                <option value="neg">(-) Negatif</option>
+                <option value="que">(?) Pertanyaan</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Hasil Mini Lab -->
+          <div id="labResultBox" class="p-6 rounded-2xl bg-gradient-to-r from-teal-50 to-sky-50 border-2 border-teal-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div id="labVisual" class="text-4xl bg-white p-3 rounded-2xl shadow-sm border border-slate-200 min-w-[72px] text-center">🍎</div>
+              <div>
+                <span id="labBadge" class="inline-block px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-tealBrand text-white mb-1">THERE IS (Singular)</span>
+                <p id="labSentence" class="text-xl sm:text-2xl font-black text-navy">There is an apple on the desk.</p>
+                <p id="labTranslation" class="text-sm text-slate-600 font-medium mt-0.5">Ada sebuah apel di atas meja.</p>
+              </div>
+            </div>
+            <button onclick="speakText(document.getElementById('labSentence').innerText)" class="btn-tactile px-5 py-3 rounded-xl bg-navy hover:bg-slate-800 text-white font-bold flex items-center gap-2 shrink-0">
+              <span>🔊</span> Dengarkan
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: GAME EDUKASI (1P & 2P SPLIT-SCREEN PID) ==================== -->
+      <section id="tab-game" class="tab-content hidden animate-fade-up space-y-6">
+        
+        <!-- Header & Mode Selector -->
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-black text-navy flex items-center gap-2">
+              <span>🎮</span> Arena Game Edukasi PID
+            </h2>
+            <p class="text-sm text-slate-500">Pilih mode 1 Player atau Duel 2 Player bersamaan di 1 layar papan interaktif!</p>
+          </div>
+
+          <!-- Toggle 1 Player / 2 Player -->
+          <div class="flex items-center gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
+            <button onclick="setGameMode(1)" id="btnMode1P" class="btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold bg-tealBrand text-white shadow">
+              👤 1 Player (Solo)
+            </button>
+            <button onclick="setGameMode(2)" id="btnMode2P" class="btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold text-slate-600 hover:bg-white">
+              👥 2 Player (Duel PID)
+            </button>
+          </div>
+        </div>
+
+        <!-- Menu Pilihan 4 Game -->
+        <div id="gameMenu" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Game 1 -->
+          <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-tealBrand shadow-sm transition flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-teal-100 text-3xl flex items-center justify-center mb-4">⚡</div>
+              <h3 class="text-lg font-extrabold text-navy">1. Adu Cepat</h3>
+              <p class="text-xs font-bold text-tealBrand uppercase tracking-wider mb-2">Speed Battle</p>
+              <p class="text-sm text-slate-600">Lengkapi kalimat rumpang secepat mungkin untuk meraih poin bonus kecepatan!</p>
+            </div>
+            <button onclick="startGame('speed')" class="btn-tactile mt-5 w-full py-3 rounded-xl bg-tealBrand hover:bg-teal-700 text-white font-extrabold text-sm">
+              Main Sekarang ➔
+            </button>
+          </div>
+
+          <!-- Game 2 -->
+          <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-orangeBrand shadow-sm transition flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-orange-100 text-3xl flex items-center justify-center mb-4">🖼️</div>
+              <h3 class="text-lg font-extrabold text-navy">2. Pilihan Gambar</h3>
+              <p class="text-xs font-bold text-orangeBrand uppercase tracking-wider mb-2">Picture Match</p>
+              <p class="text-sm text-slate-600">Amati ilustrasi benda yang muncul dan pilih kalimat yang paling tepat!</p>
+            </div>
+            <button onclick="startGame('picture')" class="btn-tactile mt-5 w-full py-3 rounded-xl bg-orangeBrand hover:bg-orange-700 text-white font-extrabold text-sm">
+              Main Sekarang ➔
+            </button>
+          </div>
+
+          <!-- Game 3 -->
+          <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-blueBrand shadow-sm transition flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-sky-100 text-3xl flex items-center justify-center mb-4">🧩</div>
+              <h3 class="text-lg font-extrabold text-navy">3. Susun Puzzle</h3>
+              <p class="text-xs font-bold text-blueBrand uppercase tracking-wider mb-2">Sentence Puzzle</p>
+              <p class="text-sm text-slate-600">Susun potongan kata acak menjadi kalimat bahasa Inggris yang benar!</p>
+            </div>
+            <button onclick="startGame('puzzle')" class="btn-tactile mt-5 w-full py-3 rounded-xl bg-blueBrand hover:bg-sky-700 text-white font-extrabold text-sm">
+              Main Sekarang ➔
+            </button>
+          </div>
+
+          <!-- Game 4 -->
+          <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-amberBrand shadow-sm transition flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-amber-100 text-3xl flex items-center justify-center mb-4">🗂️</div>
+              <h3 class="text-lg font-extrabold text-navy">4. Klasifikasi Kilat</h3>
+              <p class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-2">Sort It!</p>
+              <p class="text-sm text-slate-600">Masukkan kata benda yang muncul ke kategori <strong>THERE IS</strong> atau <strong>THERE ARE</strong>!</p>
+            </div>
+            <button onclick="startGame('sort')" class="btn-tactile mt-5 w-full py-3 rounded-xl bg-amberBrand hover:bg-amber-600 text-white font-extrabold text-sm">
+              Main Sekarang ➔
+            </button>
+          </div>
+        </div>
+
+        <!-- Area Bermain Aktif -->
+        <div id="gameArena" class="hidden bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+          <!-- Top Bar Arena -->
+          <div class="bg-navy text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <button onclick="exitGame()" class="btn-tactile px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-bold">
+                ← Kembali
+              </button>
+              <h3 id="arenaTitle" class="font-extrabold text-base sm:text-lg">Game Title</h3>
+            </div>
+            <div class="flex items-center gap-4 text-sm font-bold">
+              <span id="arenaRoundBadge" class="px-3 py-1 rounded-lg bg-white/10">Ronde 1 / 6</span>
+              <span id="arenaTimerBadge" class="px-3 py-1 rounded-lg bg-goldBrand text-navy font-black">⏱️ 15s</span>
+            </div>
+          </div>
+
+          <!-- Konten Arena (Diisi dinamis oleh JS untuk 1P atau 2P Split-Screen) -->
+          <div id="arenaBody" class="p-4 sm:p-6"></div>
+        </div>
+
+        <!-- Layar Hasil Game -->
+        <div id="gameResult" class="hidden bg-white rounded-3xl shadow-md border-2 border-goldBrand p-8 text-center animate-pop">
+          <div class="text-6xl mb-3">🏆</div>
+          <h3 id="resultHeadline" class="text-2xl sm:text-3xl font-black text-navy">Permainan Selesai!</h3>
+          <p id="resultSubtext" class="text-slate-500 font-medium mt-1 mb-6">Kerja bagus! Terus berlatih ya.</p>
+          <div id="resultScoreCards" class="flex flex-wrap justify-center gap-4 mb-7"></div>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button onclick="replayCurrentGame()" class="btn-tactile px-6 py-3.5 rounded-2xl bg-tealBrand hover:bg-teal-700 text-white font-extrabold shadow">
+              🔄 Main Lagi
+            </button>
+            <button onclick="exitGame()" class="btn-tactile px-6 py-3.5 rounded-2xl bg-slate-200 hover:bg-slate-300 text-navy font-extrabold">
+              🎮 Pilih Game Lain
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: SOAL LATIHAN (10 PG + 5 ISIAN) ==================== -->
+      <section id="tab-latihan" class="tab-content hidden animate-fade-up space-y-6">
+        <div class="bg-navy text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-tealBrand text-white text-xs font-extrabold uppercase tracking-wider mb-2">
+              Evaluasi Pemahaman
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-black">Soal Latihan: There is & There are</h2>
+            <p class="text-slate-300 text-sm mt-1">Terdiri dari 10 Soal Pilihan Ganda dan 5 Soal Isian Singkat. Kerjakan dengan teliti!</p>
+          </div>
+          <div class="bg-white/10 px-4 py-2.5 rounded-2xl border border-white/15 text-sm font-bold">
+            Total: <span class="text-goldBrand">15 Soal</span> (Skala 0–100)
+          </div>
+        </div>
+
+        <!-- Kartu Laporan Nilai (Muncul setelah submit) -->
+        <div id="quizReportCard" class="hidden bg-white rounded-3xl shadow-md border-2 border-tealBrand p-6 sm:p-8 animate-pop">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-4">
+              <div id="quizScoreCircle" class="w-24 h-24 rounded-full bg-tealBrand text-white flex flex-col items-center justify-center shadow-lg shrink-0">
+                <span id="quizScoreValue" class="text-3xl font-black">100</span>
+                <span class="text-[11px] font-bold uppercase">Nilai</span>
+              </div>
+              <div>
+                <span id="quizStatusBadge" class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-700 mb-1">LULUS • SANGAT BAIK</span>
+                <h3 class="text-xl sm:text-2xl font-black text-navy">Laporan Hasil Latihan</h3>
+                <p class="text-sm text-slate-600 font-semibold mt-0.5">
+                  Siswa: <span id="reportStudentName" class="text-navy font-bold">-</span> • No. Absen: <span id="reportStudentAbsen" class="text-navy font-bold">-</span>
+                </p>
+                <p id="reportDetailCount" class="text-xs text-slate-500 mt-1">Benar: 0 / 15 soal</p>
+              </div>
+            </div>
+            <button onclick="resetQuiz()" class="btn-tactile px-6 py-3.5 rounded-2xl bg-orangeBrand hover:bg-orange-700 text-white font-extrabold shadow shrink-0">
+              🔄 Ulangi Latihan
+            </button>
+          </div>
+        </div>
+
+        <!-- Form Soal -->
+        <div id="quizFormContainer" class="space-y-8">
+          <!-- Bagian A: Pilihan Ganda -->
+          <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-8">
+            <div class="flex items-center gap-3 mb-6 pb-4 border-b border-slate-100">
+              <span class="px-3 py-1 rounded-xl bg-tealBrand text-white font-black text-sm">Bagian A</span>
+              <h3 class="text-xl font-extrabold text-navy">Pilihan Ganda (10 Soal)</h3>
+            </div>
+            <div id="mcQuestionsList" class="space-y-6"></div>
+          </div>
+
+          <!-- Bagian B: Isian Singkat -->
+          <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-8">
+            <div class="flex items-center gap-3 mb-6 pb-4 border-b border-slate-100">
+              <span class="px-3 py-1 rounded-xl bg-orangeBrand text-white font-black text-sm">Bagian B</span>
+              <div>
+                <h3 class="text-xl font-extrabold text-navy">Isian Singkat (5 Soal)</h3>
+                <p class="text-xs text-slate-500">Ketik jawaban dengan tepat (contoh: <em>There is</em>, <em>There are</em>, <em>Is there</em>, <em>aren't</em>).</p>
+              </div>
+            </div>
+            <div id="fillQuestionsList" class="space-y-5"></div>
+          </div>
+
+          <!-- Tombol Submit -->
+          <div class="flex justify-center">
+            <button id="submitQuizBtn" onclick="submitQuiz()" class="btn-tactile px-8 py-4 rounded-2xl bg-gradient-to-r from-tealBrand to-blueBrand hover:from-teal-700 hover:to-sky-700 text-white font-black text-lg shadow-lg shadow-teal-600/25">
+              ✅ Kumpulkan & Periksa Nilai
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 5: REFLEKSI ==================== -->
+      <section id="tab-refleksi" class="tab-content hidden animate-fade-up space-y-6">
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="w-12 h-12 rounded-2xl bg-amber-100 text-2xl flex items-center justify-center">💭</span>
+            <div>
+              <h2 class="text-2xl font-black text-navy">Refleksi Pembelajaran</h2>
+              <p class="text-sm text-slate-500">Ceritakan pengalaman belajarmu tentang materi <em>There is</em> dan <em>There are</em> hari ini.</p>
+            </div>
+          </div>
+
+          <div class="space-y-6">
+            <!-- 1. Suasana Hati -->
+            <div>
+              <label class="block text-sm font-extrabold text-navy mb-3">1. Bagaimana perasaan & pemahamanmu hari ini?</label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="moodSelector">
+                <button type="button" onclick="selectMood('🤩 Sangat Paham', this)" class="mood-btn btn-tactile p-4 rounded-2xl border-2 border-slate-200 hover:border-tealBrand text-center transition">
+                  <div class="text-3xl mb-1">🤩</div>
+                  <div class="text-sm font-bold text-navy">Sangat Paham</div>
+                </button>
+                <button type="button" onclick="selectMood('🙂 Cukup Paham', this)" class="mood-btn btn-tactile p-4 rounded-2xl border-2 border-slate-200 hover:border-tealBrand text-center transition">
+                  <div class="text-3xl mb-1">🙂</div>
+                  <div class="text-sm font-bold text-navy">Cukup Paham</div>
+                </button>
+                <button type="button" onclick="selectMood('😕 Masih Bingung', this)" class="mood-btn btn-tactile p-4 rounded-2xl border-2 border-slate-200 hover:border-orangeBrand text-center transition">
+                  <div class="text-3xl mb-1">😕</div>
+                  <div class="text-sm font-bold text-navy">Masih Bingung</div>
+                </button>
+                <button type="button" onclick="selectMood('💪 Butuh Latihan Lagi', this)" class="mood-btn btn-tactile p-4 rounded-2xl border-2 border-slate-200 hover:border-orangeBrand text-center transition">
+                  <div class="text-3xl mb-1">💪</div>
+                  <div class="text-sm font-bold text-navy">Butuh Latihan Lagi</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Checklist Pemahaman -->
+            <div>
+              <label class="block text-sm font-extrabold text-navy mb-3">2. Checklist Pemahaman Materi (Centang yang sudah kamu kuasai):</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 cursor-pointer hover:bg-teal-50/50">
+                  <input type="checkbox" class="ref-check w-5 h-5 accent-tealBrand rounded" value="Membedakan benda tunggal (singular) dan jamak (plural)" />
+                  <span class="text-sm font-semibold text-slate-700">Membedakan benda tunggal (<em>singular</em>) & jamak (<em>plural</em>)</span>
+                </label>
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 cursor-pointer hover:bg-teal-50/50">
+                  <input type="checkbox" class="ref-check w-5 h-5 accent-tealBrand rounded" value="Memahami uncountable nouns selalu memakai There is" />
+                  <span class="text-sm font-semibold text-slate-700">Memahami <em>uncountable nouns</em> selalu memakai <em>There is</em></span>
+                </label>
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 cursor-pointer hover:bg-teal-50/50">
+                  <input type="checkbox" class="ref-check w-5 h-5 accent-tealBrand rounded" value="Menggunakan some pada kalimat (+) dan any pada (-) & (?)" />
+                  <span class="text-sm font-semibold text-slate-700">Menggunakan <em>some</em> pada (+) dan <em>any</em> pada (-) & (?)</span>
+                </label>
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 cursor-pointer hover:bg-teal-50/50">
+                  <input type="checkbox" class="ref-check w-5 h-5 accent-tealBrand rounded" value="Membuat kalimat negatif (isn't/aren't) dan tanya (Is/Are there)" />
+                  <span class="text-sm font-semibold text-slate-700">Membuat kalimat negatif (<em>isn't/aren't</em>) & tanya (<em>Is/Are there</em>)</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 3. Isian Singkat Refleksi -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-extrabold text-tealBrand mb-2">
+                  3. Buatlah 1 contoh kalimat menggunakan "There is" dari benda di kelasmu!
+                </label>
+                <input type="text" id="refSentenceIs" placeholder="Contoh: There is a whiteboard in my classroom." class="w-full p-3.5 rounded-2xl border-2 border-slate-200 focus:border-tealBrand outline-none text-sm font-medium" />
+              </div>
+              <div>
+                <label class="block text-sm font-extrabold text-orangeBrand mb-2">
+                  4. Buatlah 1 contoh kalimat menggunakan "There are" dari benda di kelasmu!
+                </label>
+                <input type="text" id="refSentenceAre" placeholder="Contoh: There are twenty chairs in my classroom." class="w-full p-3.5 rounded-2xl border-2 border-slate-200 focus:border-orangeBrand outline-none text-sm font-medium" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-extrabold text-navy mb-2">
+                5. Bagian materi mana yang paling menarik atau masih perlu dijelaskan ulang oleh Guru Nova Nasako?
+              </label>
+              <textarea id="refNote" rows="3" placeholder="Tuliskan pendapat atau pertanyaanmu di sini..." class="w-full p-3.5 rounded-2xl border-2 border-slate-200 focus:border-navy outline-none text-sm font-medium"></textarea>
+            </div>
+
+            <button onclick="saveReflection()" class="btn-tactile px-7 py-4 rounded-2xl bg-navy hover:bg-slate-800 text-white font-extrabold text-base shadow-lg">
+              💾 Simpan & Tampilkan Ringkasan Refleksi
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu Ringkasan Refleksi -->
+        <div id="reflectionSummaryCard" class="hidden bg-gradient-to-br from-white to-teal-50/50 rounded-3xl shadow-md border-2 border-tealBrand p-6 sm:p-8 animate-pop">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200 mb-5">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-tealBrand text-white text-xs font-extrabold uppercase">Ringkasan Refleksi Siswa</span>
+              <h3 class="text-xl font-black text-navy mt-1" id="sumStudentInfo">-</h3>
+            </div>
+            <div id="sumMoodBadge" class="px-4 py-2 rounded-2xl bg-goldBrand text-navy font-extrabold text-sm">-</div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
+            <div class="bg-white p-4 rounded-2xl border border-slate-200">
+              <p class="font-extrabold text-slate-400 uppercase text-xs mb-2">Checklist Pemahaman:</p>
+              <ul id="sumChecklist" class="space-y-1.5 text-slate-700 font-medium list-disc list-inside"></ul>
+            </div>
+            <div class="space-y-3">
+              <div class="bg-white p-4 rounded-2xl border border-teal-200">
+                <p class="font-extrabold text-tealBrand text-xs uppercase mb-1">Kalimat "There is" Buatan Siswa:</p>
+                <p id="sumIs" class="font-bold text-navy text-base">-</p>
+              </div>
+              <div class="bg-white p-4 rounded-2xl border border-orange-200">
+                <p class="font-extrabold text-orangeBrand text-xs uppercase mb-1">Kalimat "There are" Buatan Siswa:</p>
+                <p id="sumAre" class="font-bold text-navy text-base">-</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 bg-white p-4 rounded-2xl border border-slate-200 text-sm">
+            <p class="font-extrabold text-slate-400 uppercase text-xs mb-1">Pesan untuk Guru Nova Nasako:</p>
+            <p id="sumNote" class="text-slate-700 font-medium">-</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Konsisten -->
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs sm:text-sm font-semibold text-slate-500">
+      Karya dari <span class="text-navy font-extrabold">Nova Nasako, SMPN 1 Kelumpang Barat</span> • Bahasa Inggris Kelas 7 Semester 2
+    </footer>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LENGKAP ==================== -->
+  <script>
+    /* =========================================================================
+       1. STATE GLOBAL, AUDIO WEB API & TEXT-TO-SPEECH (EN-US)
+       ========================================================================= */
+    const state = {
+      studentName: '',
+      studentAbsen: '',
+      isMuted: false,
+      currentTab: 'identitas',
+      selectedMood: '',
+      gameMode: 1, // 1 = Solo, 2 = 2 Player Split Screen PID
+      currentGameType: null,
+      gameTimer: null
+    };
+
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) audioCtx = new AudioContextClass();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    // Efek suara ringan menggunakan Web Audio API
+    function playSound(type) {
+      if (state.isMuted) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        const now = ctx.currentTime;
+        if (type === 'click') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, now);
+          osc.frequency.exponentialRampToValueAtTime(300, now + 0.06);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+          osc.start(now);
+          osc.stop(now + 0.06);
+        } else if (type === 'correct') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.setValueAtTime(659.25, now + 0.08); // E5
+          osc.frequency.setValueAtTime(783.99, now + 0.16); // G5
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+          osc.start(now);
+          osc.stop(now + 0.32);
+        } else if (type === 'wrong') {
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.linearRampToValueAtTime(150, now + 0.22);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now);
+          osc.stop(now + 0.24);
+        } else if (type === 'win') {
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((freq, idx) => {
+            const o = ctx.createOscillator();
+            const g = ctx.createGain();
+            o.type = 'triangle';
+            o.connect(g);
+            g.connect(ctx.destination);
+            o.frequency.setValueAtTime(freq, now + idx * 0.1);
+            g.gain.setValueAtTime(0.18, now + idx * 0.1);
+            g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.1 + 0.28);
+            o.start(now + idx * 0.1);
+            o.stop(now + idx * 0.1 + 0.28);
+          });
+        }
+      } catch (e) {
+        // Abaikan jika browser memblokir audio
+      }
+    }
+
+    function toggleMute() {
+      state.isMuted = !state.isMuted;
+      document.getElementById('muteIcon').textContent = state.isMuted ? '🔇' : '🔊';
+      showToast(state.isMuted ? 'Suara dimatikan' : 'Suara diaktifkan', 'info');
+    }
+
+    // Text-to-Speech Bahasa Inggris (en-US)
+    function speakText(text) {
+      if (state.isMuted) {
+        showToast('Suara sedang dimatikan (Mute). Aktifkan ikon 🔊 terlebih dahulu.', 'warning');
+        return;
+      }
+      try {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = 'en-US';
+          utter.rate = 0.9;
+          window.speechSynthesis.speak(utter);
+        } else {
+          showToast('Browser tidak mendukung fitur suara teks.', 'warning');
+        }
+      } catch (e) {
+        showToast('Gagal memutar audio pelafalan.', 'warning');
+      }
+    }
+
+    // Toast Notification (Pengganti alert)
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toastContainer');
+      const colors = {
+        info: 'bg-navy text-white border-slate-700',
+        success: 'bg-emerald-600 text-white border-emerald-500',
+        warning: 'bg-amber-500 text-navy border-amber-400',
+        error: 'bg-rose-600 text-white border-rose-500'
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-2xl shadow-lg border text-sm font-bold animate-pop ${colors[type] || colors.info}`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => el.remove(), 300);
+      }, 2800);
+    }
+
+    /* =========================================================================
+       2. LOGIN, LOGOUT & NAVIGASI TAB
+       ========================================================================= */
+    document.getElementById('loginForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nameVal = document.getElementById('studentNameInput').value.trim();
+      const absenVal = document.getElementById('studentAbsenInput').value.trim();
+      const errBox = document.getElementById('loginError');
+      const errText = document.getElementById('loginErrorText');
+
+      if (!nameVal || !absenVal) {
+        errText.textContent = 'Nama Lengkap dan Nomor Absen wajib diisi!';
+        errBox.classList.remove('hidden');
+        playSound('wrong');
+        return;
+      }
+
+      errBox.classList.add('hidden');
+      state.studentName = nameVal;
+      state.studentAbsen = absenVal;
+
+      document.getElementById('headerStudentName').textContent = state.studentName;
+      document.getElementById('headerStudentAbsen').textContent = `No. Absen: ${state.studentAbsen}`;
+
+      document.getElementById('loginPage').classList.add('hidden');
+      document.getElementById('mainApp').classList.remove('hidden');
+
+      playSound('correct');
+      showToast(`Selamat datang, ${state.studentName}!`, 'success');
+      switchTab('identitas');
+      updateMiniLab();
+      renderQuiz();
+    });
+
+    function logoutStudent() {
+      playSound('click');
+      stopGameTimer();
+      document.getElementById('mainApp').classList.add('hidden');
+      document.getElementById('loginPage').classList.remove('hidden');
+      document.getElementById('studentNameInput').value = '';
+      document.getElementById('studentAbsenInput').value = '';
+      showToast('Anda telah keluar dari sesi belajar.', 'info');
+    }
+
+    function switchTab(tabName) {
+      playSound('click');
+      state.currentTab = tabName;
+      stopGameTimer();
+
+      document.querySelectorAll('.tab-content').forEach(sec => sec.classList.add('hidden'));
+      const target = document.getElementById(`tab-${tabName}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        if (btn.dataset.tab === tabName) {
+          btn.className = 'nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold flex items-center gap-2 transition bg-goldBrand text-navy shadow';
+        } else {
+          btn.className = 'nav-tab btn-tactile px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 transition text-slate-300 hover:bg-white/10 hover:text-white';
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* =========================================================================
+       3. MATERI: FILTER TAMPILAN & MINI LAB INTERAKTIF
+       ========================================================================= */
+    function setMateriView(mode) {
+      playSound('click');
+      const grid = document.getElementById('materiGrid');
+      const cardIs = document.getElementById('cardThereIs');
+      const cardAre = document.getElementById('cardThereAre');
+      const btns = { both: 'btnViewBoth', is: 'btnViewIs', are: 'btnViewAre' };
+
+      Object.keys(btns).forEach(k => {
+        const b = document.getElementById(btns[k]);
+        b.className = k === mode
+          ? 'btn-tactile px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-navy'
+          : 'btn-tactile px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white hover:bg-white/10';
+      });
+
+      if (mode === 'both') {
+        grid.className = 'grid grid-cols-1 lg:grid-cols-2 gap-6';
+        cardIs.classList.remove('hidden');
+        cardAre.classList.remove('hidden');
+      } else if (mode === 'is') {
+        grid.className = 'grid grid-cols-1 max-w-3xl mx-auto gap-6';
+        cardIs.classList.remove('hidden');
+        cardAre.classList.add('hidden');
+      } else {
+        grid.className = 'grid grid-cols-1 max-w-3xl mx-auto gap-6';
+        cardIs.classList.add('hidden');
+        cardAre.classList.remove('hidden');
+      }
+    }
+
+    const labData = {
+      apple:  { emoji: '🍎', singular: 'an apple', plural: 'apples', idSing: 'sebuah apel', idPlur: 'apel', uncountable: false, place: 'on the desk', idPlace: 'di atas meja' },
+      book:   { emoji: '📘', singular: 'a book', plural: 'books', idSing: 'sebuah buku', idPlur: 'buku', uncountable: false, place: 'on the shelf', idPlace: 'di atas rak' },
+      pencil: { emoji: '✏️', singular: 'a pencil', plural: 'pencils', idSing: 'sebuah pensil', idPlur: 'pensil', uncountable: false, place: 'in the bag', idPlace: 'di dalam tas' },
+      chair:  { emoji: '🪑', singular: 'a chair', plural: 'chairs', idSing: 'sebuah kursi', idPlur: 'kursi', uncountable: false, place: 'in the room', idPlace: 'di dalam ruangan' },
+      water:  { emoji: '💧', singular: 'water', plural: 'water', idSing: 'air', idPlur: 'air', uncountable: true, place: 'in the bottle', idPlace: 'di dalam botol' },
+      milk:   { emoji: '🥛', singular: 'milk', plural: 'milk', idSing: 'susu', idPlur: 'susu', uncountable: true, place: 'in the glass', idPlace: 'di dalam gelas' },
+      sugar:  { emoji: '🧂', singular: 'sugar', plural: 'sugar', idSing: 'gula', idPlur: 'gula', uncountable: true, place: 'in the jar', idPlace: 'di dalam toples' }
+    };
+
+    function updateMiniLab() {
+      const nounKey = document.getElementById('labNoun').value;
+      const qty = document.getElementById('labQty').value;
+      const type = document.getElementById('labType').value;
+      const item = labData[nounKey];
+
+      const isSingularOrUnc = item.uncountable || qty === '1';
+      let sentence = '';
+      let trans = '';
+      let visual = item.emoji;
+
+      if (!item.uncountable) {
+        if (qty === '2') visual = item.emoji + item.emoji;
+        else if (qty === '3') visual = item.emoji + item.emoji + item.emoji;
+        else if (qty === 'many') visual = item.emoji + item.emoji + item.emoji + '+';
+      }
+
+      if (isSingularOrUnc) {
+        const nounPhrase = item.uncountable
+          ? (type === 'pos' ? `some ${item.singular}` : `any ${item.singular}`)
+          : item.singular;
+        const idPhrase = item.uncountable ? item.idSing : item.idSing;
+
+        if (type === 'pos') {
+          sentence = `There is ${nounPhrase} ${item.place}.`;
+          trans = `Ada ${idPhrase} ${item.idPlace}.`;
+        } else if (type === 'neg') {
+          sentence = `There isn't ${nounPhrase} ${item.place}.`;
+          trans = `Tidak ada ${idPhrase} ${item.idPlace}.`;
+        } else {
+          sentence = `Is there ${nounPhrase} ${item.place}?`;
+          trans = `Apakah ada ${idPhrase} ${item.idPlace}?`;
+        }
+      } else {
+        const qtyMapEn = { '2': 'two', '3': 'three', 'many': 'many' };
+        const qtyMapId = { '2': 'dua', '3': 'tiga', 'many': 'banyak' };
+        const qEn = type === 'pos' ? qtyMapEn[qty] : (qty === 'many' ? 'any' : qtyMapEn[qty]);
+        const qId = qtyMapId[qty];
+
+        if (type === 'pos') {
+          sentence = `There are ${qEn} ${item.plural} ${item.place}.`;
+          trans = `Ada ${qId} ${item.idPlur} ${item.idPlace}.`;
+        } else if (type === 'neg') {
+          sentence = `There aren't any ${item.plural} ${item.place}.`;
+          trans = `Tidak ada ${item.idPlur} ${item.idPlace}.`;
+        } else {
+          sentence = `Are there ${qEn} ${item.plural} ${item.place}?`;
+          trans = `Apakah ada ${qId} ${item.idPlur} ${item.idPlace}?`;
+        }
+      }
+
+      const box = document.getElementById('labResultBox');
+      const badge = document.getElementById('labBadge');
+      if (isSingularOrUnc) {
+        box.className = 'p-6 rounded-2xl bg-gradient-to-r from-teal-50 to-sky-50 border-2 border-teal-200 flex flex-col sm:flex-row items-center justify-between gap-4';
+        badge.className = 'inline-block px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-tealBrand text-white mb-1';
+        badge.textContent = item.uncountable ? 'THERE IS (Uncountable)' : 'THERE IS (Singular)';
+      } else {
+        box.className = 'p-6 rounded-2xl bg-gradient-to-r from-orange-50 to-amber-50 border-2 border-orange-200 flex flex-col sm:flex-row items-center justify-between gap-4';
+        badge.className = 'inline-block px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-orangeBrand text-white mb-1';
+        badge.textContent = 'THERE ARE (Plural)';
+      }
+
+      document.getElementById('labVisual').textContent = visual;
+      document.getElementById('labSentence').textContent = sentence;
+      document.getElementById('labTranslation').textContent = trans;
+    }
+
+    /* =========================================================================
+       4. GAME EDUKASI (1 PLAYER & 2 PLAYER SPLIT-SCREEN PID)
+       ========================================================================= */
+    const gameBank = {
+      speed: [
+        { q: '___ three books on the desk.', opts: ['There is', 'There are', 'Is there', 'Are there'], ans: 'There are' },
+        { q: '___ some water in the bottle.', opts: ['There is', 'There are', 'isn\'t', 'aren\'t'], ans: 'There is' },
+        { q: '___ any cats in the room?', opts: ['There is', 'Is there', 'Are there', 'There are'], ans: 'Are there' },
+        { q: 'There ___ a red apple on the table.', opts: ['is', 'are', 'aren\'t', 'am'], ans: 'is' },
+        { q: 'There ___ any chairs here.', opts: ['is', 'isn\'t', 'aren\'t', 'are'], ans: 'aren\'t' },
+        { q: '___ a whiteboard in your class?', opts: ['Is there', 'Are there', 'There is', 'There are'], ans: 'Is there' },
+        { q: 'There ___ some milk in the glass.', opts: ['are', 'is', 'aren\'t', 'am'], ans: 'is' },
+        { q: 'There ___ many pencils in the box.', opts: ['is', 'isn\'t', 'are', 'am'], ans: 'are' }
+      ],
+      picture: [
+        { visual: '🍎', label: '1 Apel Merah', opts: ['There is an apple.', 'There are apples.', 'There aren\'t any apples.'], ans: 'There is an apple.' },
+        { visual: '📘📗📙📕', label: '4 Buku', opts: ['There is a book.', 'There are four books.', 'Is there a book?'], ans: 'There are four books.' },
+        { visual: '🥛', label: 'Segelas Susu (Uncountable)', opts: ['There are some milk.', 'There is some milk.', 'There are two milks.'], ans: 'There is some milk.' },
+        { visual: '✏️✏️✏️', label: '3 Pensil', opts: ['There are three pencils.', 'There is three pencils.', 'There isn\'t a pencil.'], ans: 'There are three pencils.' },
+        { visual: '🐱🐱', label: '2 Kucing', opts: ['There is two cats.', 'There are two cats.', 'There is a cat.'], ans: 'There are two cats.' },
+        { visual: '🪑', label: '1 Kursi', opts: ['There are chairs.', 'There is a chair.', 'There aren\'t chairs.'], ans: 'There is a chair.' }
+      ],
+      puzzle: [
+        { words: ['There', 'is', 'a', 'red', 'apple', 'on', 'the', 'table'], answer: 'There is a red apple on the table' },
+        { words: ['There', 'are', 'three', 'books', 'on', 'the', 'shelf'], answer: 'There are three books on the shelf' },
+        { words: ['There', 'is', 'some', 'milk', 'in', 'the', 'glass'], answer: 'There is some milk in the glass' },
+        { words: ['Are', 'there', 'two', 'cats', 'in', 'the', 'room?'], answer: 'Are there two cats in the room?' },
+        { words: ['There', 'are', 'many', 'pencils', 'in', 'the', 'box'], answer: 'There are many pencils in the box' }
+      ],
+      sort: [
+        { item: 'an umbrella ☂️', ans: 'THERE IS' },
+        { item: 'five pencils ✏️', ans: 'THERE ARE' },
+        { item: 'some sugar 🧂', ans: 'THERE IS' },
+        { item: 'two chairs 🪑', ans: 'THERE ARE' },
+        { item: 'some milk 🥛', ans: 'THERE IS' },
+        { item: 'a whiteboard 📋', ans: 'THERE IS' },
+        { item: 'many students 🎓', ans: 'THERE ARE' },
+        { item: 'some water 💧', ans: 'THERE IS' }
+      ]
+    };
+
+    let activeGame = {
+      type: null,
+      questions: [],
+      round: 0,
+      totalRounds: 6,
+      timeLeft: 15,
+      scores: [0, 0], // [P1, P2]
+      answered: [false, false],
+      puzzleState: [
+        { pool: [], built: [] },
+        { pool: [], built: [] }
+      ]
+    };
+
+    function setGameMode(mode) {
+      playSound('click');
+      state.gameMode = mode;
+      const b1 = document.getElementById('btnMode1P');
+      const b2 = document.getElementById('btnMode2P');
+      if (mode === 1) {
+        b1.className = 'btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold bg-tealBrand text-white shadow';
+        b2.className = 'btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold text-slate-600 hover:bg-white';
+      } else {
+        b1.className = 'btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold text-slate-600 hover:bg-white';
+        b2.className = 'btn-tactile px-4 py-2.5 rounded-xl text-sm font-extrabold bg-orangeBrand text-white shadow';
+      }
+      if (!document.getElementById('gameArena').classList.contains('hidden')) {
+        startGame(state.currentGameType);
+      }
+    }
+
+    function shuffleArr(arr) {
+      return [...arr].sort(() => Math.random() - 0.5);
+    }
+
+    function stopGameTimer() {
+      if (state.gameTimer) {
+        clearInterval(state.gameTimer);
+        state.gameTimer = null;
+      }
+    }
+
+    function startGame(type) {
+      playSound('click');
+      stopGameTimer();
+      state.currentGameType = type;
+
+      const titles = {
+        speed: '⚡ Adu Cepat (Speed Battle)',
+        picture: '🖼️ Pilihan Gambar (Picture Match)',
+        puzzle: '🧩 Susun Puzzle (Sentence Puzzle)',
+        sort: '🗂️ Klasifikasi Kilat (Sort It!)'
+      };
+
+      const rawList = shuffleArr(gameBank[type]);
+      activeGame.type = type;
+      activeGame.totalRounds = Math.min(type === 'puzzle' ? 4 : 6, rawList.length);
+      activeGame.questions = rawList.slice(0, activeGame.totalRounds);
+      activeGame.round = 0;
+      activeGame.scores = [0, 0];
+
+      document.getElementById('gameMenu').classList.add('hidden');
+      document.getElementById('gameResult').classList.add('hidden');
+      document.getElementById('gameArena').classList.remove('hidden');
+      document.getElementById('arenaTitle').textContent = titles[type];
+
+      loadGameRound();
+    }
+
+    function replayCurrentGame() {
+      if (state.currentGameType) startGame(state.currentGameType);
+    }
+
+    function exitGame() {
+      playSound('click');
+      stopGameTimer();
+      document.getElementById('gameArena').classList.add('hidden');
+      document.getElementById('gameResult').classList.add('hidden');
+      document.getElementById('gameMenu').classList.remove('hidden');
+    }
+
+    function loadGameRound() {
+      stopGameTimer();
+      if (activeGame.round >= activeGame.totalRounds) {
+        showGameResult();
+        return;
+      }
+
+      activeGame.answered = [false, false];
+      activeGame.timeLeft = activeGame.type === 'puzzle' ? 25 : 15;
+
+      document.getElementById('arenaRoundBadge').textContent = `Ronde ${activeGame.round + 1} / ${activeGame.totalRounds}`;
+      document.getElementById('arenaTimerBadge').textContent = `⏱️ ${activeGame.timeLeft}s`;
+
+      const q = activeGame.questions[activeGame.round];
+      const body = document.getElementById('arenaBody');
+
+      if (activeGame.type === 'puzzle') {
+        const shuffled = shuffleArr(q.words);
+        activeGame.puzzleState = [
+          { pool: [...shuffled], built: [] },
+          { pool: [...shuffled], built: [] }
+        ];
+      }
+
+      const players = state.gameMode === 1 ? [0] : [0, 1];
+      const gridClass = state.gameMode === 1 ? 'max-w-2xl mx-auto' : 'grid grid-cols-1 md:grid-cols-2 gap-4';
+
+      body.innerHTML = `<div class="${gridClass}">` + players.map(pIdx => renderPlayerPanel(pIdx, q)).join('') + `</div>`;
+
+      state.gameTimer = setInterval(() => {
+        activeGame.timeLeft--;
+        document.getElementById('arenaTimerBadge').textContent = `⏱️ ${activeGame.timeLeft}s`;
+        if (activeGame.timeLeft <= 0) {
+          stopGameTimer();
+          activeGame.round++;
+          loadGameRound();
+        }
+      }, 1000);
+    }
+
+    function renderPlayerPanel(pIdx, q) {
+      const isP1 = pIdx === 0;
+      const themeBorder = isP1 ? 'border-teal-300 bg-teal-50/40' : 'border-orange-300 bg-orange-50/40';
+      const badgeBg = isP1 ? 'bg-tealBrand' : 'bg-orangeBrand';
+      const label = state.gameMode === 1 ? (state.studentName || 'Player 1') : (isP1 ? 'Player 1 (Tim Teal)' : 'Player 2 (Tim Oranye)');
+
+      let contentHtml = '';
+
+      if (activeGame.type === 'speed') {
+        contentHtml = `
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center mb-4 shadow-sm">
+            <p class="text-xs font-bold text-slate-400 uppercase mb-1">Lengkapi Kalimat:</p>
+            <p class="text-lg sm:text-xl font-black text-navy">${q.q}</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            ${q.opts.map(opt => `
+              <button onclick="handleGameAnswer(${pIdx}, '${opt.replace(/'/g, "\\'")}', this)"
+                class="p${pIdx}-opt btn-tactile py-4 px-3 rounded-2xl bg-white hover:bg-slate-50 border-2 border-slate-200 font-extrabold text-navy text-base shadow-sm">
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else if (activeGame.type === 'picture') {
+        contentHtml = `
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center mb-4 shadow-sm">
+            <div class="text-5xl mb-2">${q.visual}</div>
+            <p class="text-xs font-bold text-slate-500 uppercase">${q.label}</p>
+          </div>
+          <div class="space-y-2.5">
+            ${q.opts.map(opt => `
+              <button onclick="handleGameAnswer(${pIdx}, '${opt.replace(/'/g, "\\'")}', this)"
+                class="p${pIdx}-opt btn-tactile w-full py-3.5 px-4 rounded-2xl bg-white hover:bg-slate-50 border-2 border-slate-200 font-extrabold text-navy text-sm sm:text-base shadow-sm text-left">
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else if (activeGame.type === 'sort') {
+        contentHtml = `
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 text-center mb-4 shadow-sm">
+            <p class="text-xs font-bold text-slate-400 uppercase mb-2">Termasuk Kategori Mana?</p>
+            <p class="text-2xl sm:text-3xl font-black text-navy">${q.item}</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <button onclick="handleGameAnswer(${pIdx}, 'THERE IS', this)"
+              class="p${pIdx}-opt btn-tactile py-5 px-3 rounded-2xl bg-tealBrand hover:bg-teal-700 text-white font-black text-lg shadow">
+              THERE IS
+            </button>
+            <button onclick="handleGameAnswer(${pIdx}, 'THERE ARE', this)"
+              class="p${pIdx}-opt btn-tactile py-5 px-3 rounded-2xl bg-orangeBrand hover:bg-orange-700 text-white font-black text-lg shadow">
+              THERE ARE
+            </button>
+          </div>
+        `;
+      } else if (activeGame.type === 'puzzle') {
+        contentHtml = `
+          <div class="bg-white p-4 rounded-2xl border-2 border-dashed border-slate-300 min-h-[72px] mb-3 flex flex-wrap gap-2 items-center" id="puzzleBuilt-${pIdx}">
+            <span class="text-xs text-slate-400 font-semibold">Ketuk kata di bawah untuk menyusun kalimat...</span>
+          </div>
+          <div class="flex flex-wrap gap-2 mb-3" id="puzzlePool-${pIdx}">
+            ${activeGame.puzzleState[pIdx].pool.map((w, idx) => `
+              <button onclick="tapPuzzleWord(${pIdx}, ${idx})" class="btn-tactile px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-200 hover:border-blueBrand font-bold text-navy text-sm shadow-sm">
+                ${w}
+              </button>
+            `).join('')}
+          </div>
+          <div class="flex gap-2">
+            <button onclick="resetPuzzlePlayer(${pIdx})" class="btn-tactile px-4 py-2.5 rounded-xl bg-slate-200 text-navy font-bold text-xs">↺ Ulang</button>
+            <button onclick="checkPuzzlePlayer(${pIdx})" class="btn-tactile flex-1 py-2.5 rounded-xl bg-navy text-white font-extrabold text-sm">✅ Cek Kalimat</button>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="rounded-3xl border-2 p-4 sm:p-5 ${themeBorder}">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-xl ${badgeBg} text-white font-extrabold text-xs sm:text-sm">${label}</span>
+            <span id="scoreBadge-${pIdx}" class="px-3 py-1 rounded-xl bg-white border border-slate-200 font-black text-navy text-sm">
+              Skor: ${activeGame.scores[pIdx]}
+            </span>
+          </div>
+          ${contentHtml}
+          <div id="feedback-${pIdx}" class="mt-3 text-center text-sm font-extrabold min-h-[24px]"></div>
+        </div>
+      `;
+    }
+
+    function handleGameAnswer(pIdx, chosen, btnEl) {
+      if (activeGame.answered[pIdx]) return;
+      activeGame.answered[pIdx] = true;
+
+      const q = activeGame.questions[activeGame.round];
+      const isCorrect = chosen === q.ans;
+      const fb = document.getElementById(`feedback-${pIdx}`);
+
+      document.querySelectorAll(`.p${pIdx}-opt`).forEach(b => b.disabled = true);
+
+      if (isCorrect) {
+        const bonus = Math.max(5, activeGame.timeLeft);
+        const pts = 10 + bonus;
+        activeGame.scores[pIdx] += pts;
+        playSound('correct');
+        fb.innerHTML = `<span class="text-emerald-600">✅ Benar! +${pts} poin</span>`;
+        btnEl.classList.add('ring-4', 'ring-emerald-400');
+      } else {
+        playSound('wrong');
+        fb.innerHTML = `<span class="text-rose-600">❌ Kurang tepat! Jawaban: ${q.ans}</span>`;
+        btnEl.classList.add('ring-4', 'ring-rose-400');
+      }
+
+      document.getElementById(`scoreBadge-${pIdx}`).textContent = `Skor: ${activeGame.scores[pIdx]}`;
+
+      const allDone = state.gameMode === 1 ? activeGame.answered[0] : (activeGame.answered[0] && activeGame.answered[1]);
+      if (allDone) {
+        stopGameTimer();
+        setTimeout(() => {
+          activeGame.round++;
+          loadGameRound();
+        }, 1100);
+      }
+    }
+
+    // Logika khusus Game Susun Puzzle
+    function tapPuzzleWord(pIdx, wordIdx) {
+      if (activeGame.answered[pIdx]) return;
+      playSound('click');
+      const st = activeGame.puzzleState[pIdx];
+      const [word] = st.pool.splice(wordIdx, 1);
+      st.built.push(word);
+      renderPuzzleZones(pIdx);
+    }
+
+    function resetPuzzlePlayer(pIdx) {
+      if (activeGame.answered[pIdx]) return;
+      playSound('click');
+      const st = activeGame.puzzleState[pIdx];
+      st.pool = shuffleArr([...st.pool, ...st.built]);
+      st.built = [];
+      renderPuzzleZones(pIdx);
+    }
+
+    function renderPuzzleZones(pIdx) {
+      const st = activeGame.puzzleState[pIdx];
+      const builtEl = document.getElementById(`puzzleBuilt-${pIdx}`);
+      const poolEl = document.getElementById(`puzzlePool-${pIdx}`);
+
+      builtEl.innerHTML = st.built.length
+        ? st.built.map(w => `<span class="px-3 py-1.5 rounded-lg bg-navy text-white font-bold text-sm">${w}</span>`).join('')
+        : `<span class="text-xs text-slate-400 font-semibold">Ketuk kata di bawah untuk menyusun kalimat...</span>`;
+
+      poolEl.innerHTML = st.pool.map((w, idx) => `
+        <button onclick="tapPuzzleWord(${pIdx}, ${idx})" class="btn-tactile px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-200 hover:border-blueBrand font-bold text-navy text-sm shadow-sm">
+          ${w}
+        </button>
+      `).join('');
+    }
+
+    function checkPuzzlePlayer(pIdx) {
+      if (activeGame.answered[pIdx]) return;
+      const st = activeGame.puzzleState[pIdx];
+      const q = activeGame.questions[activeGame.round];
+      const attempt = st.built.join(' ');
+      const fb = document.getElementById(`feedback-${pIdx}`);
+
+      if (attempt === q.answer) {
+        activeGame.answered[pIdx] = true;
+        const pts = 15 + activeGame.timeLeft;
+        activeGame.scores[pIdx] += pts;
+        playSound('correct');
+        fb.innerHTML = `<span class="text-emerald-600">✅ Sempurna! +${pts} poin</span>`;
+        document.getElementById(`scoreBadge-${pIdx}`).textContent = `Skor: ${activeGame.scores[pIdx]}`;
+
+        const allDone = state.gameMode === 1 ? activeGame.answered[0] : (activeGame.answered[0] && activeGame.answered[1]);
+        if (allDone) {
+          stopGameTimer();
+          setTimeout(() => {
+            activeGame.round++;
+            loadGameRound();
+          }, 1100);
+        }
+      } else {
+        playSound('wrong');
+        fb.innerHTML = `<span class="text-rose-600">❌ Urutan belum tepat, coba klik Ulang!</span>`;
+      }
+    }
+
+    function showGameResult() {
+      stopGameTimer();
+      playSound('win');
+      document.getElementById('gameArena').classList.add('hidden');
+      document.getElementById('gameResult').classList.remove('hidden');
+
+      const cards = document.getElementById('resultScoreCards');
+      const headline = document.getElementById('resultHeadline');
+      const subtext = document.getElementById('resultSubtext');
+
+      if (state.gameMode === 1) {
+        headline.textContent = `Hebat, ${state.studentName || 'Siswa'}! 🎉`;
+        subtext.textContent = 'Kamu telah menyelesaikan semua ronde permainan.';
+        cards.innerHTML = `
+          <div class="px-8 py-5 rounded-3xl bg-teal-50 border-2 border-tealBrand">
+            <p class="text-xs font-bold text-tealBrand uppercase">Skor Akhir</p>
+            <p class="text-4xl font-black text-navy mt-1">${activeGame.scores[0]}</p>
+          </div>
+        `;
+      } else {
+        const [s1, s2] = activeGame.scores;
+        if (s1 > s2) {
+          headline.textContent = '🏆 Player 1 (Tim Teal) Menang!';
+        } else if (s2 > s1) {
+          headline.textContent = '🏆 Player 2 (Tim Oranye) Menang!';
+        } else {
+          headline.textContent = '🤝 Hasil Seri! Keduanya Hebat!';
+        }
+        subtext.textContent = 'Pertandingan seru di Papan Interaktif Digital!';
+        cards.innerHTML = `
+          <div class="px-7 py-5 rounded-3xl bg-teal-50 border-2 border-tealBrand">
+            <p class="text-xs font-bold text-tealBrand uppercase">Player 1 (Tim Teal)</p>
+            <p class="text-4xl font-black text-navy mt-1">${s1}</p>
+          </div>
+          <div class="px-7 py-5 rounded-3xl bg-orange-50 border-2 border-orangeBrand">
+            <p class="text-xs font-bold text-orangeBrand uppercase">Player 2 (Tim Oranye)</p>
+            <p class="text-4xl font-black text-navy mt-1">${s2}</p>
+          </div>
+        `;
+      }
+    }
+
+    /* =========================================================================
+       5. SOAL LATIHAN (10 PILIHAN GANDA + 5 ISIAN SINGKAT)
+       ========================================================================= */
+    const quizMC = [
+      { q: '___ a red apple on the table.', opts: ['There is', 'There are', 'Are there', 'There aren\'t'], ans: 0, exp: '"a red apple" adalah benda tunggal (singular), jadi gunakan There is.' },
+      { q: '___ three colorful books on the shelf.', opts: ['There is', 'Is there', 'There are', 'There isn\'t'], ans: 2, exp: '"three colorful books" adalah benda jamak (plural), jadi gunakan There are.' },
+      { q: 'There ___ some milk in the glass.', opts: ['are', 'is', 'aren\'t', 'were'], ans: 1, exp: '"milk" adalah benda tak terhitung (uncountable noun), selalu memakai There is.' },
+      { q: 'There aren\'t ___ chairs in the empty room.', opts: ['a', 'an', 'some', 'any'], ans: 3, exp: 'Pada kalimat negatif (-), gunakan "any" sebelum kata benda jamak/tak terhitung.' },
+      { q: '___ any sugar left in the jar?', opts: ['Are there', 'There are', 'Is there', 'There is'], ans: 2, exp: '"sugar" adalah uncountable noun, sehingga kalimat tanyanya menggunakan Is there.' },
+      { q: 'There is ___ umbrella near the door.', opts: ['a', 'an', 'many', 'two'], ans: 1, exp: '"umbrella" diawali bunyi vokal, sehingga menggunakan artikel "an".' },
+      { q: '___ many students in the classroom today.', opts: ['There is', 'There are', 'Is there', 'There isn\'t'], ans: 1, exp: '"many students" adalah benda jamak (plural), jadi menggunakan There are.' },
+      { q: 'Is there a cat under the chair? — No, ___.', opts: ['there is', 'there are', 'there isn\'t', 'there aren\'t'], ans: 2, exp: 'Jawaban singkat negatif untuk "Is there...?" adalah "No, there isn\'t."' },
+      { q: 'There ___ some water in the bottle.', opts: ['is', 'are', 'aren\'t', 'am'], ans: 0, exp: '"water" adalah uncountable noun, maka selalu menggunakan "is".' },
+      { q: 'Are there two pencils in your bag? — Yes, ___.', opts: ['there is', 'there are', 'there isn\'t', 'there aren\'t'], ans: 1, exp: 'Jawaban singkat positif untuk "Are there...?" adalah "Yes, there are."' }
+    ];
+
+    const quizFill = [
+      { q: '__________ a whiteboard in front of the class. (Positif)', accept: ['there is', "there's"], display: 'There is', exp: '"a whiteboard" adalah benda tunggal (singular), gunakan There is.' },
+      { q: '__________ five pencils in my pencil case. (Positif)', accept: ['there are'], display: 'There are', exp: '"five pencils" adalah benda jamak (plural), gunakan There are.' },
+      { q: '__________ any money in my pocket. (Negatif - gunakan bentuk singkat/lengkap)', accept: ["there isn't", 'there is not'], display: "There isn't / There is not", exp: '"money" adalah uncountable noun, bentuk negatifnya There isn\'t / There is not.' },
+      { q: '__________ any books on your desk? (Kalimat Tanya)', accept: ['are there'], display: 'Are there', exp: '"books" adalah benda jamak (plural), kalimat tanyanya menggunakan Are there.' },
+      { q: 'There are not __________ apples in the basket. (Lengkapi kata penentu)', accept: ['any'], display: 'any', exp: 'Kalimat negatif (-) menggunakan kata "any".' }
+    ];
+
+    function renderQuiz() {
+      const mcContainer = document.getElementById('mcQuestionsList');
+      mcContainer.innerHTML = quizMC.map((item, idx) => `
+        <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200" id="mcBox-${idx}">
+          <p class="font-bold text-navy text-sm sm:text-base mb-3">${idx + 1}. ${item.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${item.opts.map((opt, oIdx) => `
+              <label class="flex items-center gap-3 p-3 rounded-xl bg-white border-2 border-slate-200 cursor-pointer hover:border-tealBrand transition">
+                <input type="radio" name="mc-${idx}" value="${oIdx}" class="w-4 h-4 accent-tealBrand" />
+                <span class="text-sm font-semibold text-slate-700">${String.fromCharCode(65 + oIdx)}. ${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+          <div id="mcFb-${idx}" class="hidden mt-3 text-xs sm:text-sm font-semibold p-3 rounded-xl"></div>
+        </div>
+      `).join('');
+
+      const fillContainer = document.getElementById('fillQuestionsList');
+      fillContainer.innerHTML = quizFill.map((item, idx) => `
+        <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200" id="fillBox-${idx}">
+          <p class="font-bold text-navy text-sm sm:text-base mb-2.5">${idx + 11}. ${item.q}</p>
+          <input type="text" id="fillInput-${idx}" placeholder="Ketik jawabanmu di sini..." autocomplete="off"
+            class="w-full sm:w-96 px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-orangeBrand outline-none text-sm font-bold text-navy bg-white" />
+          <div id="fillFb-${idx}" class="hidden mt-3 text-xs sm:text-sm font-semibold p-3 rounded-xl"></div>
+        </div>
+      `).join('');
+    }
+
+    function normalizeAnswer(str) {
+      return str.trim().toLowerCase().replace(/\s+/g, ' ').replace(/’/g, "'");
+    }
+
+    function submitQuiz() {
+      let correctCount = 0;
+
+      // Cek Pilihan Ganda
+      quizMC.forEach((item, idx) => {
+        const selected = document.querySelector(`input[name="mc-${idx}"]:checked`);
+        const fb = document.getElementById(`mcFb-${idx}`);
+        fb.classList.remove('hidden');
+
+        if (selected && parseInt(selected.value, 10) === item.ans) {
+          correctCount++;
+          fb.className = 'mt-3 text-xs sm:text-sm font-semibold p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800';
+          fb.innerHTML = `✅ Benar! ${item.exp}`;
+        } else {
+          fb.className = 'mt-3 text-xs sm:text-sm font-semibold p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800';
+          fb.innerHTML = `❌ Belum tepat. Kunci: <strong>${item.opts[item.ans]}</strong> — ${item.exp}`;
+        }
+      });
+
+      // Cek Isian Singkat
+      quizFill.forEach((item, idx) => {
+        const val = normalizeAnswer(document.getElementById(`fillInput-${idx}`).value);
+        const fb = document.getElementById(`fillFb-${idx}`);
+        fb.classList.remove('hidden');
+
+        if (item.accept.includes(val)) {
+          correctCount++;
+          fb.className = 'mt-3 text-xs sm:text-sm font-semibold p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800';
+          fb.innerHTML = `✅ Benar! ${item.exp}`;
+        } else {
+          fb.className = 'mt-3 text-xs sm:text-sm font-semibold p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800';
+          fb.innerHTML = `❌ Belum tepat. Kunci: <strong>${item.display}</strong> — ${item.exp}`;
+        }
+      });
+
+      const score = Math.round((correctCount / 15) * 100);
+      document.getElementById('quizScoreValue').textContent = score;
+      document.getElementById('reportStudentName').textContent = state.studentName;
+      document.getElementById('reportStudentAbsen').textContent = state.studentAbsen;
+      document.getElementById('reportDetailCount').textContent = `Benar: ${correctCount} dari 15 soal`;
+
+      const badge = document.getElementById('quizStatusBadge');
+      const circle = document.getElementById('quizScoreCircle');
+      if (score >= 85) {
+        badge.textContent = 'LULUS • SANGAT BAIK 🌟';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-700 mb-1';
+        circle.className = 'w-24 h-24 rounded-full bg-emerald-600 text-white flex flex-col items-center justify-center shadow-lg shrink-0';
+        playSound('win');
+      } else if (score >= 70) {
+        badge.textContent = 'LULUS • BAIK 👍';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-teal-100 text-teal-700 mb-1';
+        circle.className = 'w-24 h-24 rounded-full bg-tealBrand text-white flex flex-col items-center justify-center shadow-lg shrink-0';
+        playSound('correct');
+      } else {
+        badge.textContent = 'PERLU LATIHAN LAGI 💪';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800 mb-1';
+        circle.className = 'w-24 h-24 rounded-full bg-orangeBrand text-white flex flex-col items-center justify-center shadow-lg shrink-0';
+        playSound('wrong');
+      }
+
+      const report = document.getElementById('quizReportCard');
+      report.classList.remove('hidden');
+      report.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      showToast(`Nilai latihanmu: ${score}`, 'success');
+    }
+
+    function resetQuiz() {
+      playSound('click');
+      document.getElementById('quizReportCard').classList.add('hidden');
+      renderQuiz();
+      showToast('Soal latihan telah direset.', 'info');
+    }
+
+    /* =========================================================================
+       6. REFLEKSI PEMBELAJARAN
+       ========================================================================= */
+    function selectMood(moodText, btnEl) {
+      playSound('click');
+      state.selectedMood = moodText;
+      document.querySelectorAll('.mood-btn').forEach(b => {
+        b.classList.remove('border-tealBrand', 'bg-teal-50', 'ring-4', 'ring-teal-500/20');
+        b.classList.add('border-slate-200');
+      });
+      btnEl.classList.remove('border-slate-200');
+      btnEl.classList.add('border-tealBrand', 'bg-teal-50', 'ring-4', 'ring-teal-500/20');
+    }
+
+    function saveReflection() {
+      const sIs = document.getElementById('refSentenceIs').value.trim();
+      const sAre = document.getElementById('refSentenceAre').value.trim();
+      const note = document.getElementById('refNote').value.trim();
+      const checks = Array.from(document.querySelectorAll('.ref-check:checked')).map(c => c.value);
+
+      if (!state.selectedMood) {
+        playSound('wrong');
+        showToast('Pilih suasana hati belajarmu terlebih dahulu!', 'warning');
+        return;
+      }
+      if (!sIs || !sAre) {
+        playSound('wrong');
+        showToast('Tuliskan contoh kalimat There is dan There are terlebih dahulu!', 'warning');
+        return;
+      }
+
+      playSound('win');
+      document.getElementById('sumStudentInfo').textContent = `${state.studentName} (No. Absen: ${state.studentAbsen})`;
+      document.getElementById('sumMoodBadge').textContent = state.selectedMood;
+      document.getElementById('sumChecklist').innerHTML = checks.length
+        ? checks.map(c => `<li>${c}</li>`).join('')
+        : '<li class="text-slate-400">Belum ada poin yang dicentang.</li>';
+      document.getElementById('sumIs').textContent = sIs;
+      document.getElementById('sumAre').textContent = sAre;
+      document.getElementById('sumNote').textContent = note || 'Tidak ada catatan tambahan.';
+
+      const card = document.getElementById('reflectionSummaryCard');
+      card.classList.remove('hidden');
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      showToast('Refleksi berhasil disimpan!', 'success');
+    }
+  </script>
+</body>
+</html>
